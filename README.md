@@ -1,5 +1,16 @@
-# 👋 Hi, I’m Ahmed Mohamed Salah Abu Zeina
-![Coding GIF](https://media.giphy.com/media/3o7qDPzUQ2w7e5l9Ha/giphy.gif)
+
+<h1 align="center">Hi 👋, I’m Ahmed Mohamed Salah Abu Zeina</h1>
+<h3 align="center">Web Developer | Front-End Enthusiast </h3>
+
+- 👀 I’m interested in **Web Development, Frontend Design, and JavaScript**
+- 🌱 I’m currently learning **advanced JavaScript, Bootstrap**
+- 💞️ I’m looking to collaborate on **creative and impactful web projects**, especially in healthcare and self-development
+- 📫 How to reach me: **ahmbnmoh@gmail.com**
+- 💼 LinkedIn: [https://www.linkedin.com/in/ahmed-abozeina2](https://www.linkedin.com/in/ahmed-abozeina2)
+- 🌐 <strong>Portfolio:</strong> <a href="https://rowidahussein65.github.io/Update_myPortfolio/">rowidahussein65.github.io/Update_myPortfolio</a>
+- ⚡ Fun fact: **I enjoy solving UI challenges and turning complex ideas into elegant web designs!**
+
+---
 
 ### 💻 About Me
 - Backend Developer | Java & Python Enthusiast  
@@ -30,25 +41,49 @@
 
 ---
 
-### 📊 GitHub Stats
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmbnmoh&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmbnmoh&layout=compact&theme=radical)
+
+
+### 📊 GitHub Stats:
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rowidahussein65&show_icons=true&theme=default" alt="Rowida's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rowidahussein65&layout=compact" alt="Rowida's Top Languages" />
+</p>
+
+---
+---
+
+### 📈 GitHub Activity Overview
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/rowidahussein65" alt="GitHub Contribution Graph"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rowidahussein65&show_icons=true&theme=default" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rowidahussein65&layout=compact" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rowidahussein65" />
+</p>
 
 ---
 
-### 📫 Contact Me
-- **Gmail:** ahmbnmoh@gmail.com  
-- **LinkedIn:** [linkedin.com/in/ahmed-mohamed](https://www.linkedin.com/in/ahmed-mohamed)  
-- **Pronouns:** He/Him  
+
+### 🔗 Connect with me:
+
+- 📧 Email: **ahmbnmoh@gmail.com**
+- 💼 LinkedIn: [linkedin.com/in/ahmed-abozeina2](https://www.linkedin.com/in/ahmed-abozeina2)
+- 🐙 GitHub: [github.com/abouzeina](https://github.com/abouzeina)
 
 ---
 
-### ⚡ Fun Facts & Extras
-- I love **building modern web apps** and **solving algorithmic challenges**  
-- Passionate about **Backend Development**, **Linux**, and **Open Source**  
-- Always exploring **new technologies & tools** 🌟  
-- Big fan of **clean, modern, and raqi designs** 🎨  
+> 💡 *“Passionate about building user-friendly designs and learning new technologies to create meaningful digital experiences.”*
 
----
-
-![Coding Animation](https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif)
