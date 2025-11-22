@@ -7,7 +7,7 @@
 - 💞️ I’m looking to collaborate on **creative and impactful web projects**, especially in healthcare and self-development
 - 📫 How to reach me: **ahmbnmoh@gmail.com**
 - 💼 LinkedIn: [https://www.linkedin.com/in/ahmed-abozeina2](https://www.linkedin.com/in/ahmed-abozeina2)
-- 🌐 <strong>Portfolio:</strong> <a href="https://rowidahussein65.github.io/Update_myPortfolio/">rowidahussein65.github.io/Update_myPortfolio</a>
+- 
 - ⚡ Fun fact: **I enjoy solving UI challenges and turning complex ideas into elegant web designs!**
 
 ---
