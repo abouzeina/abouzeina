@@ -15,7 +15,7 @@ The source code is private. Open a project under the cards to see what it does a
   <img src="assets/sijil.svg" width="412" alt="Sijil: point of sale and store SaaS built with Laravel 12">
   <img src="assets/kholafa-system.svg" width="412" alt="Kholafa System: academy management on web and mobile, built with Laravel 13 and Flutter">
   <img src="assets/taj-el-waqar.svg" width="412" alt="Taj El Waqar: Quran competition judging system built with Laravel 13">
-  <img src="assets/loay-pharmacy.svg" width="412" alt="Loay Pharmacy: pharmacy accounts and stock system built with Laravel 13">
+  <img src="assets/pharmacy-system.svg" width="412" alt="Pharmacy System: pharmacy accounts and stock system built with Laravel 13">
 </p>
 
 <details>
@@ -75,7 +75,7 @@ Replaces paper judging in a seasonal Quran memorization competition.
 </details>
 
 <details>
-<summary><b>Loay Pharmacy</b>: what it does and what I built</summary>
+<summary><b>Pharmacy System</b>: what it does and what I built</summary>
 <br>
 
 Daily accounts and stock for a pharmacy business, usable as an installed app on any device.
