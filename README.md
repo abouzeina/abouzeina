@@ -1,25 +1,17 @@
-<p align="center">
-  <img src="assets/hero.svg" width="840" alt="Ahmed Abouzeina, full-stack developer working with Laravel and React">
-</p>
+<img src="assets/hero.svg" width="100%" alt="Ahmed Abouzeina. Full-stack developer: Laravel, React, WordPress, Flutter">
 
-I'm Ahmed, a full-stack developer with one year of experience. I build web applications end to end: the database and business rules in **PHP and Laravel**, and the interface in **React**, with **Flutter** when it needs a mobile app. Much of my work is bilingual, in Arabic and English, for academies, charities and small businesses.
+I build the whole thing: the database, the rules, the interface and the deploy. One year in, that means academy platforms, a point of sale, a competition judging system and a pharmacy's books, mostly in Laravel, plus WordPress sites for clients. Most of it runs in Arabic and English.
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-m-abouzeina) &nbsp;·&nbsp; [ahmbnmoh@gmail.com](mailto:ahmbnmoh@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ahmed-m-abouzeina) &nbsp;/&nbsp; [ahmbnmoh@gmail.com](mailto:ahmbnmoh@gmail.com)
 
-## Production systems
+## Systems
 
-The source code is private. Open a project under the cards to see what it does and which parts I built.
+<img src="assets/systems.svg" width="100%" alt="F-LMS, Sijil, Kholafa System, Taj El Waqar and Pharmacy System">
 
-<p align="center">
-  <img src="assets/f-lms.svg" width="832" alt="F-LMS: academy operating system with 25 modules in 8 languages, built with Laravel 12">
-  <img src="assets/sijil.svg" width="412" alt="Sijil: point of sale and store SaaS built with Laravel 12">
-  <img src="assets/kholafa-system.svg" width="412" alt="Kholafa System: academy management on web and mobile, built with Laravel 13 and Flutter">
-  <img src="assets/taj-el-waqar.svg" width="412" alt="Taj El Waqar: Quran competition judging system built with Laravel 13">
-  <img src="assets/pharmacy-system.svg" width="412" alt="Pharmacy System: pharmacy accounts and stock system built with Laravel 13">
-</p>
+The code is private, so here is what each one does and which parts are mine.
 
 <details>
-<summary><b>F-LMS</b>: what it does and what I built</summary>
+<summary><b>F-LMS</b></summary>
 <br>
 
 Runs an online academy from trial lesson to teacher payroll, with separate panels for admins, teachers and guardians.
@@ -33,7 +25,7 @@ Runs an online academy from trial lesson to teacher payroll, with separate panel
 </details>
 
 <details>
-<summary><b>Sijil</b>: what it does and what I built</summary>
+<summary><b>Sijil</b></summary>
 <br>
 
 A multi-shop platform for retailers: the till, the back office and an online store in one system.
@@ -47,7 +39,7 @@ A multi-shop platform for retailers: the till, the back office and an online sto
 </details>
 
 <details>
-<summary><b>Kholafa System</b>: what it does and what I built</summary>
+<summary><b>Kholafa System</b></summary>
 <br>
 
 Manages a Quran academy with several branches, from the study circle to the treasury.
@@ -61,7 +53,7 @@ Manages a Quran academy with several branches, from the study circle to the trea
 </details>
 
 <details>
-<summary><b>Taj El Waqar</b>: what it does and what I built</summary>
+<summary><b>Taj El Waqar</b></summary>
 <br>
 
 Replaces paper judging in a seasonal Quran memorization competition.
@@ -75,7 +67,7 @@ Replaces paper judging in a seasonal Quran memorization competition.
 </details>
 
 <details>
-<summary><b>Pharmacy System</b>: what it does and what I built</summary>
+<summary><b>Pharmacy System</b></summary>
 <br>
 
 Daily accounts and stock for a pharmacy business, usable as an installed app on any device.
@@ -88,21 +80,47 @@ Daily accounts and stock for a pharmacy business, usable as an installed app on 
 **My part:** sole developer. 40 automated tests, plus an importer for the data in the previous app.
 </details>
 
-## Public projects
+## Live and open
 
-<p align="center">
-  <a href="https://github.com/abouzeina/shabab"><img src="assets/shabab.svg" width="412" alt="Shabab Lel-Kheir: charity operations system built with Laravel 13, with role-based policies and 99 automated tests"></a>
-  <a href="https://github.com/abouzeina/english"><img src="assets/wafi.svg" width="412" alt="Wafi: English learning platform with 5,445 words in 281 lessons, built with Next.js 16 and TypeScript"></a>
-  <a href="https://github.com/abouzeina/passwords"><img src="assets/safevault.svg" width="412" alt="SafeVault PRO: password manager with in-browser AES-GCM encryption, built with JavaScript and Supabase"></a>
-  <a href="https://github.com/abouzeina/qura-lits"><img src="assets/quran-lights.svg" width="412" alt="Quran Lights: custom WordPress theme written in PHP for a Quran academy"></a>
-  <a href="https://github.com/abouzeina/kolafaacademy"><img src="assets/kholafa.svg" width="412" alt="Kholafa Academy: live website in Arabic and English"></a>
-  <a href="https://github.com/abouzeina/zaflt"><img src="assets/smart-spend.svg" width="412" alt="Smart Spend: expense tracker with budgets and reports, built with JavaScript and Firebase"></a>
+<p>
+  <a href="https://english-abouzeina.vercel.app"><img src="assets/live-wafi.jpg" width="49%" alt="Wafi, an English learning platform for Arabic speakers"></a>
+  <a href="https://kholafaacademy.online"><img src="assets/live-kholafa.jpg" width="49%" alt="Kholafa Academy, a bilingual academy website"></a>
 </p>
 
-**See them live:** [Wafi](https://english-abouzeina.vercel.app) &nbsp;·&nbsp; [SafeVault PRO](https://passwords-ecru-alpha.vercel.app) &nbsp;·&nbsp; [Kholafa Academy](https://kholafaacademy.online) &nbsp;·&nbsp; [Smart Spend](https://smart-spend-ab121-af296.web.app)
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| [**Wafi**](https://github.com/abouzeina/english) | 5,445 English words in 281 lessons, with quizzes and spaced repetition | Next.js, TypeScript, Firebase |
+| [**Shabab Lel-Kheir**](https://github.com/abouzeina/shabab) | Members, donations and cases for a charity team, with 99 tests | Laravel 13, Alpine.js |
+| [**SafeVault PRO**](https://github.com/abouzeina/passwords) | Password manager that encrypts vault items in the browser | JavaScript, Supabase |
+| [**Quran Lights**](https://github.com/abouzeina/qura-lits) | WordPress theme written from scratch, fully editable by staff | PHP, ACF Pro |
+| [**Kholafa Academy**](https://github.com/abouzeina/kolafaacademy) | Academy website with complete Arabic and English versions | HTML, CSS, JavaScript |
+| [**Smart Spend**](https://github.com/abouzeina/zaflt) | Expense tracker with budgets, reports and alerts | JavaScript, Firebase |
 
-## Stack
+## Skills
 
 <p align="center">
-  <img src="assets/stack.svg" width="840" alt="Backend: PHP, Laravel, REST APIs, WordPress. Frontend: React, Next.js, TypeScript, Tailwind. Mobile: Flutter, Dart, PWA. Data: MySQL, Supabase, Firebase. Foundations: C, C++, JavaScript, Git.">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=php,laravel,mysql,react,nextjs,ts,js,tailwind,bootstrap,jquery&theme=dark&perline=10" alt="PHP, Laravel, MySQL, React, Next.js, TypeScript, JavaScript, Tailwind, Bootstrap, jQuery"></a><br>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=wordpress,flutter,dart,firebase,supabase,nodejs,githubactions,c,cpp,git&theme=dark&perline=10" alt="WordPress, Flutter, Dart, Firebase, Supabase, Node.js, GitHub Actions, C, C++, Git"></a>
 </p>
+
+<p>
+  <img src="assets/backend.svg" width="414" alt="Backend: PHP 8, Laravel 12 and 13, MySQL, Eloquent, REST APIs, Sanctum, policies, Reverb, Pusher, web push, queues, billing, WhatsApp, Zoom, FCM, PHPUnit, Node.js, Express, SQLite">
+  <img src="assets/frontend.svg" width="414" alt="Frontend: React 19, Next.js 16, TypeScript, JavaScript, Zustand, Tailwind, Bootstrap, Framer Motion, GSAP, Swiper, ApexCharts, Chart.js, Blade, Alpine.js, jQuery, PWA, IndexedDB, Vite, shadcn/ui">
+  <img src="assets/wordpress.svg" width="414" alt="WordPress: custom themes, ACF Pro, post types, taxonomies, WooCommerce, WPML, Polylang, Contact Form 7, WPForms, Yoast SEO, Rank Math, LiteSpeed Cache, UpdraftPlus, WP Mail SMTP">
+  <img src="assets/mobile.svg" width="414" alt="Mobile and more: Flutter, Dart, Riverpod, Dio, Firebase, Supabase, PostgreSQL, Turso, AES-GCM, GitHub Actions, Hostinger, Vercel, C, C++, Git, Composer, npm">
+</p>
+
+<details>
+<summary><b>WordPress plugins I work with</b></summary>
+<br>
+
+| For | Plugins |
+| :-- | :-- |
+| Content | Advanced Custom Fields Pro, ACF Options for Polylang, Classic Editor, Post Types Order, Elementor |
+| Store | WooCommerce, WooCommerce Multilingual |
+| Languages | WPML, WPML String Translation, ACF Multilingual, Contact Form 7 Multilingual, Polylang |
+| Forms and contact | Contact Form 7, WPForms, WP Mail SMTP, WP WhatsApp Chat |
+| SEO | Yoast SEO, Yoast SEO Premium, Rank Math |
+| Speed and upkeep | LiteSpeed Cache, UpdraftPlus, Better Search Replace |
+| Media and code | Safe SVG, WPCode, Head & Footer Code, IP2Location Redirection |
+</details>
