@@ -1,89 +1,26 @@
-
-<h1 align="center">Hi 👋, I’m Ahmed Mohamed Salah Abu Zeina</h1>
-<h3 align="center">Web Developer | Front-End Enthusiast </h3>
-
-- 👀 I’m interested in **Web Development, Frontend Design, and JavaScript**
-- 🌱 I’m currently learning **advanced JavaScript, Bootstrap**
-- 💞️ I’m looking to collaborate on **creative and impactful web projects**, especially in healthcare and self-development
-- 📫 How to reach me: **ahmbnmoh@gmail.com**
-- 💼 LinkedIn: [https://www.linkedin.com/in/ahmed-abozeina2](https://www.linkedin.com/in/ahmed-abozeina2)
-- 
-- ⚡ Fun fact: **I enjoy solving UI challenges and turning complex ideas into elegant web designs!**
-
----
-
-### 💻 About Me
-- Backend Developer | Java & Python Enthusiast  
-- Frontend Developer | HTML, CSS, JavaScript & React  
-- Linux Lover & Open Source Contributor  
-- Exploring **Cybersecurity** and **Modern Web Technologies**  
-
----
-
-### 🛠 My Toolbox
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 🌟 Projects & Portfolio
-- **Portfolio Website** – Full HTML, CSS, JS & React  
-- **REST APIs** – Backend in Java & Python  
-- **Cybersecurity Scripts** – Tools & Automation  
-- **Open Source Contributions** – Coming soon 🚀  
-
----
-
-
-
-### 📊 GitHub Stats:
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rowidahussein65&show_icons=true&theme=default" alt="Rowida's GitHub Stats" />
+  <img src="assets/hero.svg" width="840" alt="Ahmed Abouzeina, full-stack developer working with Laravel and React">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rowidahussein65&layout=compact" alt="Rowida's Top Languages" />
-</p>
+I'm Ahmed, a full-stack developer with one year of experience. I build web applications end to end: the database and business rules in **PHP and Laravel**, and the interface in **React**. Much of my work is bilingual, in Arabic and English, for academies, charities and small businesses.
 
----
----
+[LinkedIn](https://www.linkedin.com/in/ahmed-m-abouzeina) &nbsp;·&nbsp; [ahmbnmoh@gmail.com](mailto:ahmbnmoh@gmail.com)
 
-### 📈 GitHub Activity Overview
+## Selected work
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/rowidahussein65" alt="GitHub Contribution Graph"/>
+  <a href="https://github.com/abouzeina/shabab"><img src="assets/shabab.svg" width="412" alt="Shabab Lel-Kheir: charity operations system built with Laravel 13, with role-based policies and 99 automated tests"></a>
+  <a href="https://github.com/abouzeina/english"><img src="assets/wafi.svg" width="412" alt="Wafi: English learning platform with 5,445 words in 281 lessons, built with Next.js 16 and TypeScript"></a>
+  <a href="https://github.com/abouzeina/passwords"><img src="assets/safevault.svg" width="412" alt="SafeVault PRO: password manager with in-browser AES-GCM encryption, built with JavaScript and Supabase"></a>
+  <a href="https://github.com/abouzeina/qura-lits"><img src="assets/quran-lights.svg" width="412" alt="Quran Lights: custom WordPress theme written in PHP for a Quran academy"></a>
+  <a href="https://github.com/abouzeina/kolafaacademy"><img src="assets/kholafa.svg" width="412" alt="Kholafa Academy: live website in Arabic and English"></a>
+  <a href="https://github.com/abouzeina/zaflt"><img src="assets/smart-spend.svg" width="412" alt="Smart Spend: expense tracker with budgets and reports, built with JavaScript and Firebase"></a>
 </p>
+
+**See them live:** [Wafi](https://english-abouzeina.vercel.app) &nbsp;·&nbsp; [SafeVault PRO](https://passwords-ecru-alpha.vercel.app) &nbsp;·&nbsp; [Kholafa Academy](https://kholafaacademy.online) &nbsp;·&nbsp; [Smart Spend](https://smart-spend-ab121-af296.web.app)
+
+## Stack
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rowidahussein65&show_icons=true&theme=default" />
+  <img src="assets/stack.svg" width="840" alt="Backend: PHP, Laravel, WordPress, REST APIs. Frontend: React, Next.js, TypeScript, Tailwind. Data: SQL, Supabase, Firebase. Foundations: C, C++, JavaScript, Git.">
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rowidahussein65&layout=compact" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rowidahussein65" />
-</p>
-
----
-
-
-### 🔗 Connect with me:
-
-- 📧 Email: **ahmbnmoh@gmail.com**
-- 💼 LinkedIn: [linkedin.com/in/ahmed-abozeina2](https://www.linkedin.com/in/ahmed-abozeina2)
-- 🐙 GitHub: [github.com/abouzeina](https://github.com/abouzeina)
-
----
-
-> 💡 *“Passionate about building user-friendly designs and learning new technologies to create meaningful digital experiences.”*
-

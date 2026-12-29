@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 372" width="840" height="372" role="img" aria-label="Ahmed Abouzeina, full-stack developer working with Laravel and React">
+<title>Ahmed Abouzeina, full-stack developer working with Laravel and React</title>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F4EBDC}.m{font-family:ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',monospace}.mu{fill:#A9BDBC}
+.g{opacity:.25}.g1{animation:a1 8s infinite}.g2{animation:a2 8s infinite}.g3{animation:a3 8s infinite}
+@keyframes a1{0%,10%{opacity:1}18%,80%{opacity:.2}88%,100%{opacity:1}}
+@keyframes a2{0%,20%{opacity:.2}26%,36%{opacity:1}44%,58%{opacity:.2}64%,72%{opacity:1}80%,100%{opacity:.2}}
+@keyframes a3{0%,40%{opacity:.2}46%,56%{opacity:1}62%,100%{opacity:.2}}
+.p{animation:p 8s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes p{0%,10%{transform:translateX(0);fill:#62D3E8}24%,32%{transform:translateX(286px);fill:#62D3E8}44%,54%{transform:translateX(572px);fill:#F0B64E}64%,70%{transform:translateX(286px);fill:#F0B64E}84%,100%{transform:translateX(0);fill:#F0B64E}}
+.r{opacity:0;animation:r 12s infinite}.r1{opacity:1}.r2{animation-delay:4s}.r3{animation-delay:8s}
+@keyframes r{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
+.u{stroke-dasharray:96;animation:u 1.2s ease-out both}@keyframes u{from{stroke-dashoffset:96}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.g{opacity:.8}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="838" height="370" rx="16" fill="#0C1D21" stroke="#28474D" stroke-width="2"/>
+<text x="40" y="86" font-size="58" font-weight="800" letter-spacing="-1.5">Ahmed Abouzeina</text>
+<path class="u" d="M42 108h96" stroke="#FF6B57" stroke-width="5" stroke-linecap="round"/>
+<text x="40" y="150" font-size="27" font-weight="600">Full-stack developer, Laravel and React</text>
+<g font-size="21"><text class="r r1 mu" x="40" y="188">I model the data, write the rules and test them.</text><text class="r r2 mu" x="40" y="188">I build interfaces in Arabic and English.</text><text class="r r3 mu" x="40" y="188">I ship it and keep it running.</text></g>
+<path d="M228 275h98M514 275h98" stroke="#28474D" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<g class="n1"><rect x="40" y="232" width="188" height="86" rx="12" fill="#132A2F" stroke="#28474D" stroke-width="2"/><rect class="g g1" x="40" y="232" width="188" height="86" rx="12" fill="none" stroke="#62D3E8" stroke-width="3"/><text x="60" y="270" font-size="24" font-weight="700">React</text><text x="60" y="298" font-size="16" class="mu">interface</text></g><g class="n2"><rect x="326" y="232" width="188" height="86" rx="12" fill="#132A2F" stroke="#28474D" stroke-width="2"/><rect class="g g2" x="326" y="232" width="188" height="86" rx="12" fill="none" stroke="#FF6B57" stroke-width="3"/><text x="346" y="270" font-size="24" font-weight="700">Laravel</text><text x="346" y="298" font-size="16" class="mu">rules and policies</text></g><g class="n3"><rect x="612" y="232" width="188" height="86" rx="12" fill="#132A2F" stroke="#28474D" stroke-width="2"/><rect class="g g3" x="612" y="232" width="188" height="86" rx="12" fill="none" stroke="#F0B64E" stroke-width="3"/><text x="632" y="270" font-size="24" font-weight="700">SQL</text><text x="632" y="298" font-size="16" class="mu">data</text></g>
+<circle class="p" cx="134" cy="342" r="8" fill="#62D3E8"/><path d="M134 342h572" stroke="#28474D" stroke-width="2" opacity=".7"/>
+</svg>
